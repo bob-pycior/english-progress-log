@@ -2,10 +2,13 @@
 
 **START HERE — key facts (read this block first):**
 
-- Last synced: 2026-11-23
-- Most recent session: 2026-11-23 — Grammar: fifth Units 1–6 revision round, PART B (Polish → English), fast drill, one sentence at a time. ALL 6 UNITS DONE (60 sentences). The sentences are recorded below in English as given in the notes; the Polish prompts were …
+- Last synced: 2026-12-11
+- Most recent session: 2026-12-11 — Type: speaking lesson (voice, claude.ai). No Murphy unit, no Callan book material.
+- Most recent lesson: 2026-11-23 — Grammar: fifth Units 1–6 revision round, PART B (Polish → English), fast drill, one sentence at a time. ALL 6 UNITS DONE (60 sentences). The sentences are recorded below in English as given in the notes; the Polish prompts were …
 - Current Murphy unit: Unit 7 — Present perfect (have/has + past participle) — IN PROGRESS; status: Started 2026-10-29 (not yet completed); to be started fresh in the next lesson (Bob's decision, 2026-11-23). Units 1–6 completed.
 - Current Callan stage: Stage 2 (Book 1 covers Stages 1–2); Book 1; position: continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number still not recorded, worth noting next session
+- Speaking lessons since last grammar lesson: not recorded yet
+- Last baseline check: none recorded
 - Next step: see "Next steps" below (first item: Start Murphy Unit 7 (present perfect) fresh in the next lesson. Bob decided on 2026-11-23 to stop revising Units 1–6 and move forward.)
 
 How to read this log: every question set and Polish sentence set already used is listed under its date in the Session Log. Do not repeat them. The Session Log runs from oldest to newest, so the last entry is the most recent. Sections: Grammar Progress, Revision log, Next steps, Session Log, Callan Method Tracker, Vocabulary.
@@ -46,10 +49,12 @@ Tracks units completed, when, and recurring errors seen in each unit.
 
 - **2026-11-23 — Fifth Units 1–6 revision round, PART B (Polish → English), 10 sentences per unit, 60 in total, all six units done (voice mode).** Tenses were correct in nearly every sentence; do/does/did forms were strong; Bob self-corrected almost every error after a hint. Main patterns: prepositions ("to the gym" for the third session in a row; "for dinner", "listen to", "think about", "work on", "into the room"), articles (a / the / no article, e.g. "a book", "the train", "mobile games"), question word order ("why are your colleagues…", "why didn't you call…"), and no "did" with was/were ("where were you"). Other slips: 3rd person -s after do/does ("does your brother own"), "I'll call you back" (not "I call"), the embedded question "where my keys are", "I think you're right" (not "I'm thinking"). **Decision: Bob stopped revising Units 1–6 and will move forward. Parts C and D of the fifth round are dropped. Murphy Unit 7 (present perfect) starts fresh in the next lesson.**
 
+- **2026-12-11 — Speaking lesson (voice), work scenarios (no Murphy unit).** Main patterns: articles (missing "the"/"a": "the best moment", "at too early a stage", "the most common reason"); "suggest" + -ing; past simple with "yesterday" (not present perfect or present); "will" + base verb; "when" + present simple for the future; plural agreement ("there are no blockers"); fixed phrase "at the same time"; comparative forms and word order ("simpler", "other copies"). Strengths: correct first conditional, several self-corrections.
+
 ## Next steps
 
 1. Start Murphy Unit 7 (present perfect) fresh in the next lesson. Bob decided on 2026-11-23 to stop revising Units 1–6 and move forward.
-2. Baseline speaking check (overdue).
+2. Baseline speaking check (overdue; still not done on 2026-12-11).
 3. Log vocabulary: keep adding the words that come up in each lesson to the vocabulary list.
 4. Record the exact Callan page/question number. The position so far: Book 1, Stage 2, continuing from the tallest/biggest tree questions.
 5. Keep an eye on the main error patterns: prepositions (to the gym, listen to, work on), articles, has/have with singular subjects ("one of my dogs", "my studio"), and question word order.
@@ -58,6 +63,7 @@ Tracks units completed, when, and recurring errors seen in each unit.
 8. Short drills on existential word order ("there are" / "can sit") and superlative/comparative word order ("most noticeable").
 9. Still pending: British expressions/colloquialisms lesson, embedded questions (progressing — first used 2026-10-29; "where my keys are" slipped on 2026-11-23), and the book's own Additional Exercises (~p.300s).
 10. At the start of each voice session, Bob pastes the "START HERE" block from the README, because voice Claude cannot read the live log page.
+11. Speaking-lesson drills (from 2026-12-11): articles a/an/the (still the main recurring error, e.g. "the best moment", "the most common reason"), "suggest" + -ing, past simple with "yesterday", plural agreement ("there are no blockers"), "at the same time". Count of speaking lessons since the last grammar lesson is not recorded.
 
 ---
 
@@ -762,6 +768,33 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 
 ---
 
+- **2026-12-11:**
+  - Type: speaking lesson (voice, claude.ai). No Murphy unit, no Callan book material.
+  - Work scenarios practised (do not repeat these exact ones):
+    1. Polite disagreement with a teammate about feature timing (present perfect encouraged)
+    2. Giving feedback on a design to a colleague
+    3. Stand-up update (yesterday / today / blockers)
+    4. Pitching a project to a listener, defending originality and answering pushback on monetization and delivery timeline
+  - Errors (wrong → correct):
+    - "I'm not sure that is best moment" / "we are on too early stage" → "I'm not sure this is the best moment" / "we're at too early a stage" (missing article a/the)
+    - "it's most common reason" → "it's the most common reason" (missing "the")
+    - "more simplest" → "simpler" (comparative form; self-corrected)
+    - "I suggest to check" / "I suggest to increase" → "I suggest checking" / "I suggest increasing" (suggest + -ing)
+    - "when it gonna move" → "when it moves" (present simple after "when" for future time)
+    - "yesterday I've made / I check / I pick" → "yesterday I made / I checked / I picked" (past simple with finished time)
+    - "I will looking for" → "I will look for" (base verb after "will")
+    - "nothing blocks me" / "there's no blockers" → "there are no blockers" (plural agreement)
+    - "in the same time" / "on the same time" → "at the same time" (fixed phrase)
+    - "more original than another copy of copy" → "more original than other copies" (comparative word order + plural noun)
+    - "if we make proper advertise" → "if we do proper advertising" (verb vs noun form, collocation)
+  - Small slips: "second one is from X" → "the second one…"; "in recent time" → "recently" / "in recent times"; "an painter" → "a painter"; "based on the other ideas" → "based on ideas from other designers"; "that's the strongest point" → "I think the strongest point is…"; "three four prototypes" → "three or four prototypes".
+  - Strengths: clear three-part stand-up structure; correct first conditional ("it will be obvious if we advertise"); self-corrected "simpler" and a mid-sentence "I suggest" slip without help; confident, natural answers under pushback; good word choice ("noise" for visual clutter).
+  - Vocabulary added: blockers, a later iteration, outline thickness, at the same time, proper advertising, "I suggest" + -ing (see vocabulary.md).
+  - Counters: speaking lessons since last grammar lesson — not recorded (prior count unknown). Baseline speaking check: NOT done.
+  - Next steps: keep drilling articles (a/an/the), still the main recurring error; do the baseline speaking check (overdue); record the exact Callan page/question number; drill "suggest + -ing", past simple with "yesterday", and "at the same time".
+
+---
+
 ## Callan Method Tracker
 
 - **Current Stage:** Stage 2 (Book 1 covers Stages 1–2)
@@ -821,3 +854,9 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | sense of humour | the ability to find things funny (UK spelling; US "humor") | 2026-11-18 | "He has a sense of humour." |
 | do / did / done | do (present), did (past), done (past participle); we "do" exercises, not "make" them | 2026-11-18 | "In the previous lesson, we did some exercises." |
 | around / about | both mean "approximately"; not "something around" | 2026-11-18 | "around 12" / "about 12" |
+| blockers | things stopping your work | 2026-12-11 | "There are no blockers." |
+| a later iteration | a future version of a project | 2026-12-11 | "We'll add that feature in a later iteration." |
+| outline thickness | how thick a drawn line is | 2026-12-11 | "I suggest increasing the outline thickness." |
+| at the same time | simultaneously (not "in/on the same time") | 2026-12-11 | "We are making three or four prototypes at the same time." |
+| proper advertising | good-quality marketing (noun "advertising", not "advertise") | 2026-12-11 | "It will be obvious if we do proper advertising." |
+| I suggest + -ing | polite way to recommend an action (not "suggest to") | 2026-12-11 | "I suggest checking the data again." |
