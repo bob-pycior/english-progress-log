@@ -2,14 +2,16 @@
 
 **START HERE — key facts (read this block first):**
 
-- Last synced: 2026-12-11
-- Most recent session: 2026-12-11 — Type: speaking lesson (voice, claude.ai). No Murphy unit, no Callan book material.
-- Most recent lesson: 2026-11-23 — Grammar: fifth Units 1–6 revision round, PART B (Polish → English), fast drill, one sentence at a time. ALL 6 UNITS DONE (60 sentences). The sentences are recorded below in English as given in the notes; the Polish prompts were …
-- Current Murphy unit: Unit 7 — Present perfect (have/has + past participle) — IN PROGRESS; status: Started 2026-10-29 (not yet completed); to be started fresh in the next lesson (Bob's decision, 2026-11-23). Units 1–6 completed.
-- Current Callan stage: Stage 2 (Book 1 covers Stages 1–2); Book 1; position: continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number still not recorded, worth noting next session
-- Speaking lessons since last grammar lesson: not recorded yet
+- Last synced: 2026-12-20
+- Most recent session: 2026-12-11 — speaking: Work scenarios practised: Polite disagreement with a teammate about feature timing (present perfect encouraged); Giving feedback on a design to a colleague; Stand-up update (yesterday / today / blockers); Pitching a project to a …
+- Current Murphy unit: Unit 7 — Present perfect (have/has + past participle) — IN PROGRESS; status: Started 2026-10-29 (not yet completed); postponed until the fifth lesson of the 4:1 mix (4 speaking, then 1 grammar); it restarts fresh (Bob's decision, 2026-11-23). Units 1–6 completed.
+- Current Callan stage: Stage 2 (Book 1 covers Stages 1–2); Book 1; position: continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number: unknown, ask Bob at the start of the next Callan lesson
+- Lessons since last grammar lesson: 1 of 4 speaking done.
+- Mix rule: 4 speaking, then 1 grammar. The mix decides the lesson type. Next-step lines are only suggestions.
 - Last baseline check: none recorded
-- Next step: see "Next steps" below (first item: Start Murphy Unit 7 (present perfect) fresh in the next lesson. Bob decided on 2026-11-23 to stop revising Units 1–6 and move forward.)
+- Next step: Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-20).
+- Next step: Murphy Unit 7 (present perfect) is postponed until the fifth lesson in the 4:1 mix (4 speaking, then 1 grammar). It restarts fresh, as Bob decided on 2026-11-23.
+- More next steps: see "Next steps" below.
 
 How to read this log: every question set and Polish sentence set already used is listed under its date in the Session Log. Do not repeat them. The Session Log runs from oldest to newest, so the last entry is the most recent. Sections: Grammar Progress, Revision log, Next steps, Session Log, Callan Method Tracker, Vocabulary.
 
@@ -29,7 +31,7 @@ Tracks units completed, when, and recurring errors seen in each unit.
 | 4 | Verbs not normally used in the continuous form (know, want, need, believe, understand, remember, belong, contain, consist, depend, seem, prefer) | 2026-09-21 | **Two main recurring patterns to target next — came up repeatedly across all rounds:** (1) 3rd person singular agreement, missing -s (e.g. "understand" instead of "understands"); (2) do/does question formation (do with singular subjects, does with plural; extra -s after does, e.g. "does he needs" instead of "does he need"). Also: missing possessive apostrophe-s ("people problems" instead of "people's problems", "team budget" instead of "team's budget"); missing/wrong articles ("new employee" instead of "a new employee"); occasional vocabulary mix-ups (advertise vs. advertisement, consist of vs. contains from). A focused do-vs-does oral drill (2 rounds, no translation) was already conducted this session — Bob reported not yet fully comfortable with it, so **flag do/does question formation for continued practice in upcoming sessions.** |
 | 5 | Past simple (regular/irregular verbs; positive/negative/question forms; didn't + base form) | 2026-09-22 | Strong session — 15/15 translation sentences, mostly correct first try. Recurring: article errors with non-specific/uncountable nouns (e.g. "the interesting movie" instead of "an interesting movie", "the coffee and tea" instead of "coffee and tea"); irregular past tense mix-ups under pressure ("both" for "bought", "bring" not converted to "brought") — both self-corrected after a hint; tense mismatch in subordinate clauses (e.g. "before we leave" instead of "before we left"). do/does question formation (flagged in Unit 4) was not specifically retested this session. |
 | 6 | Past continuous (was/were + -ing; interrupted actions with past simple) | 2026-09-24 | Strong session — 5/5 translation sentences correct, all oral drills eventually correct, good self-correction throughout. Recurring: article errors with meals ("a dinner" instead of "dinner", occurred twice); subject-verb agreement ("they was working" instead of "they were working"); vague time expressions ("at night" instead of a specific hour, needed prompting); early construction slips mixing up which clause takes past continuous vs. past simple in interrupted-action sentences, resolved with guided correction. **Units 1–6 (present/past tense group) now COMPLETE** — next: Murphy's "Additional Exercises" mixed review drill (Units 1–6, ~p.300s) before starting Unit 7. |
-| 7 | Present perfect (have/has + past participle) — **IN PROGRESS** | Started 2026-10-29 (not yet completed); to be started fresh in the next lesson (Bob's decision, 2026-11-23) | Theory covered: present perfect for unspecified time / past-relevant-to-now results vs. past simple for finished/specified time. Errors so far: articles (still the most frequent slip, even inside new structures: "such a big tree", "a new level"); has/have agreement with plural subjects ("have your parents"); dropped subject "I" (fixed after pausing); "yet" vs. "just" and placement of "just"; "enter" takes no preposition ("enter my home"); "respond to", not "respond on"; "made" (not "done") for game levels; existential word order ("There are eight trees in my garden", not "In my garden are eight trees" — recurring). **First embedded question** ("Have you ever wondered how it feels...") — initial word-order error, then corrected. Next: "yet", "already", "just" in more depth; keep do/does warm-up. **2026-11-09 (first lesson after a one-week break):** do/does warm-up needed several attempts after the break (do→does, "a mobile games"); 10-sentence present perfect set with "yet", "already", "just", "never", "been to" — most needed one correction, several correct first try. New patterns: **"been to" (not "been in/at")**, has/have agreement with singular subjects (twice), placement of "never", tense of the second clause ("I have lost my phone and I can't find it"). Free conversation corrections: "did some cleaning" (not "made"), "I decided that I would take a break" (backshift), "he doesn't write code", "a question" (not "a questions"). Pronunciation: "bought" repeatedly said as "both/boat/board" — new, unresolved, see Callan tracker. Embedded questions: first used successfully 2026-10-29, so progressing rather than pending. **2026-11-13:** do/does warm-up all correct (one article + verb-form fix); two 5-sentence present perfect sets — "been to" pattern now solid, has/have agreement improving; remaining slips: article with "the United States", placement of "just" and "yet". Bob asked why "I haven't received an answer yet" takes present perfect (explained: present relevance) and why plural nouns sometimes still need "the" — good rule internalization. **New recurring drill (Bob's request):** was/were and do/does with singular vs. plural subjects — Bob kept saying "roles was", "offers was" in free speech; the 5-sentence singular→plural transformation drill was all correct first try, so he knows the rule in isolation and the fix is a brief pause before the verb. Repeat as a short warm-up in upcoming lessons. |
+| 7 | Present perfect (have/has + past participle) — **IN PROGRESS** | Started 2026-10-29 (not yet completed); postponed until the fifth lesson of the 4:1 mix (4 speaking, then 1 grammar); it restarts fresh (Bob's decision, 2026-11-23) | Theory covered: present perfect for unspecified time / past-relevant-to-now results vs. past simple for finished/specified time. Errors so far: articles (still the most frequent slip, even inside new structures: "such a big tree", "a new level"); has/have agreement with plural subjects ("have your parents"); dropped subject "I" (fixed after pausing); "yet" vs. "just" and placement of "just"; "enter" takes no preposition ("enter my home"); "respond to", not "respond on"; "made" (not "done") for game levels; existential word order ("There are eight trees in my garden", not "In my garden are eight trees" — recurring). **First embedded question** ("Have you ever wondered how it feels...") — initial word-order error, then corrected. Next: "yet", "already", "just" in more depth; keep do/does warm-up. **2026-11-09 (first lesson after a one-week break):** do/does warm-up needed several attempts after the break (do→does, "a mobile games"); 10-sentence present perfect set with "yet", "already", "just", "never", "been to" — most needed one correction, several correct first try. New patterns: **"been to" (not "been in/at")**, has/have agreement with singular subjects (twice), placement of "never", tense of the second clause ("I have lost my phone and I can't find it"). Free conversation corrections: "did some cleaning" (not "made"), "I decided that I would take a break" (backshift), "he doesn't write code", "a question" (not "a questions"). Pronunciation: "bought" repeatedly said as "both/boat/board" — new, unresolved, see Callan tracker. Embedded questions: first used successfully 2026-10-29, so progressing rather than pending. **2026-11-13:** do/does warm-up all correct (one article + verb-form fix); two 5-sentence present perfect sets — "been to" pattern now solid, has/have agreement improving; remaining slips: article with "the United States", placement of "just" and "yet". Bob asked why "I haven't received an answer yet" takes present perfect (explained: present relevance) and why plural nouns sometimes still need "the" — good rule internalization. **New recurring drill (Bob's request):** was/were and do/does with singular vs. plural subjects — Bob kept saying "roles was", "offers was" in free speech; the 5-sentence singular→plural transformation drill was all correct first try, so he knows the rule in isolation and the fix is a brief pause before the verb. Repeat as a short warm-up in upcoming lessons. |
 
 ## Revision log
 
@@ -53,25 +55,49 @@ Tracks units completed, when, and recurring errors seen in each unit.
 
 ## Next steps
 
-1. Start Murphy Unit 7 (present perfect) fresh in the next lesson. Bob decided on 2026-11-23 to stop revising Units 1–6 and move forward.
-2. Baseline speaking check (overdue; still not done on 2026-12-11).
+1. Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-20).
+2. Murphy Unit 7 (present perfect) is postponed until the fifth lesson in the 4:1 mix (4 speaking, then 1 grammar). It restarts fresh, as Bob decided on 2026-11-23.
 3. Log vocabulary: keep adding the words that come up in each lesson to the vocabulary list.
-4. Record the exact Callan page/question number. The position so far: Book 1, Stage 2, continuing from the tallest/biggest tree questions.
+4. Callan page/question number: unknown, ask Bob at the start of the next Callan lesson. The position so far: Book 1, Stage 2, continuing from the tallest/biggest tree questions.
 5. Keep an eye on the main error patterns: prepositions (to the gym, listen to, work on), articles, has/have with singular subjects ("one of my dogs", "my studio"), and question word order.
 6. Keep the was/were and do/does singular/plural drill as a short warm-up (Bob's request, 2026-11-13).
 7. Short pronunciation drill on "bought" (open since 2026-11-09).
 8. Short drills on existential word order ("there are" / "can sit") and superlative/comparative word order ("most noticeable").
 9. Still pending: British expressions/colloquialisms lesson, embedded questions (progressing — first used 2026-10-29; "where my keys are" slipped on 2026-11-23), and the book's own Additional Exercises (~p.300s).
 10. At the start of each voice session, Bob pastes the "START HERE" block from the README, because voice Claude cannot read the live log page.
-11. Speaking-lesson drills (from 2026-12-11): articles a/an/the (still the main recurring error, e.g. "the best moment", "the most common reason"), "suggest" + -ing, past simple with "yesterday", plural agreement ("there are no blockers"), "at the same time". Count of speaking lessons since the last grammar lesson is not recorded.
+11. Speaking-lesson drills (from 2026-12-11): articles a/an/the (still the main recurring error, e.g. "the best moment", "the most common reason"), "suggest" + -ing, past simple with "yesterday", plural agreement ("there are no blockers"), "at the same time". The count of lessons since the last grammar lesson is now worked out from the Type of each Session Log entry.
 
 ---
 
 ## Session Log
 
-Dated log of what was practiced each session, so exercises/pages aren't repeated.
+Dated log of what was practiced each session, so exercises/pages aren't repeated. The table lists the type of every session (the 4:1 mix counts speaking and baseline lessons).
+
+| Date | Type |
+|------|------|
+| 2026-09-15 | grammar |
+| 2026-09-16 | grammar |
+| 2026-09-16 | grammar |
+| 2026-09-21 | grammar |
+| 2026-09-22 | grammar |
+| 2026-09-24 | grammar |
+| 2026-10-15 | grammar (revision) |
+| 2026-10-16 | grammar (revision) |
+| 2026-10-19 | grammar (revision) |
+| 2026-10-20 | grammar (revision) |
+| 2026-10-22 | speaking (Callan Book 1, Stage 2) |
+| 2026-10-27 | speaking (Callan Book 1, Stage 2) |
+| 2026-10-28 | grammar (mixed-tense review) |
+| 2026-10-29 | grammar (Murphy Unit 7 started, with a short Callan round) |
+| 2026-11-09 | grammar |
+| 2026-11-13 | grammar |
+| 2026-11-18 | grammar |
+| 2026-11-23 | no lesson (log sync troubleshooting; not counted) |
+| 2026-11-23 | grammar (revision) |
+| 2026-12-11 | speaking |
 
 - **2026-09-15:**
+  - Type: grammar
   - Grammar: Murphy Unit 1 (present continuous), Callan-style rapid Q&A (~10 exchanges) + 5 Polish-to-English translation sentences on the same unit
   - Polish-to-English sentences used (avoid repeating):
     1. Ona teraz gotuje obiad.
@@ -88,6 +114,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-09-16:**
+  - Type: grammar
   - Grammar: Murphy Unit 2 (present simple), Callan-style rapid Q&A across 3 rounds (~24 exchanges total) + 3 sets of 5 Polish-to-English translation sentences (15 total)
   - Polish-to-English sentences used (avoid repeating):
     - Set 1:
@@ -119,6 +146,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-09-16 (session 2):**
+  - Type: grammar
   - Grammar: Murphy Unit 3 (present continuous vs. present simple contrast), Callan-style rapid Q&A (~8 exchanges) + 5 Polish-to-English translation sentences on the same contrast
   - Callan: Book 1, Stage 1 — "how many... are there" question set with concrete number answers (pictures on walls, pupils in classroom), ~3 exchanges. First session incorporating real Callan Book 1, Stage 1 material alongside the Murphy-based hybrid approach.
   - Polish-to-English sentences used (avoid repeating):
@@ -138,6 +166,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-09-21:**
+  - Type: grammar
   - Grammar: Murphy Unit 4 (verbs not normally used in the continuous form — know, want, need, believe, understand, remember, belong, contain, consist, depend, seem, prefer). Callan-style Q&A round using these verbs, followed by 3 sets of 5 Polish-to-English translation sentences (15 total) targeting Unit 4 verbs plus recurring 3rd-person singular agreement and do/does question formation. Finished with a focused oral drill (2 rounds, no Polish translation) practicing only do vs. does question formation with various subjects and verbs.
   - Polish-to-English sentences used (avoid repeating):
     - Set 1:
@@ -170,6 +199,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-09-22:**
+  - Type: grammar
   - Grammar: Murphy Unit 5 (past simple — regular/irregular verbs, positive/negative/question forms) — COMPLETED. Covered theory (regular -ed vs. irregular forms; didn't + base form for negatives/questions). Extensive oral drilling on irregular verbs: ate, went, bought, slept, felt, brought. Two full sets of Polish→English translation practice (15 sentences total).
   - Polish-to-English sentences used (avoid repeating):
     - Set A:
@@ -200,6 +230,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-09-24:**
+  - Type: grammar
   - Grammar: Murphy Unit 6 (past continuous — was/were + -ing; interrupted actions with past simple) — COMPLETED. Covered theory (past continuous for actions in progress at a specific past moment; "when" + past simple for interruption). Warm-up drill on irregular past simple verbs (ate, went, bought, woke up) — all correct after self-correction. Extensive oral drilling on interrupted-action sentences ("I was walking my dog when it started raining", "I was reading when I fell asleep", "the lights went out when I was cooking dinner"). Five Polish-to-English translation sentences.
   - Polish-to-English sentences used (avoid repeating):
     1. Kiedy zadzwoniłeś, spałem. → I was sleeping when you called me.
@@ -219,6 +250,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-15** (lesson done in claude.ai chat, synced here afterwards):
+  - Type: grammar (revision)
   - Grammar: Revision of Murphy Units 1-6, done as two full oral rounds, tense by tense (Unit 1 → 6, then again). Callan-style rapid Q&A only, no Polish translation sentences. Bob chose a slow, calm approach: more rounds of the same drills before mixing tenses or starting Unit 7.
   - Questions used (avoid repeating exactly):
     - Round 1:
@@ -278,6 +310,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-16** (lesson done in claude.ai chat, synced here afterwards):
+  - Type: grammar (revision)
   - Grammar: Second revision session on Murphy Units 1-6, in four parts: (A) Callan-style oral Q&A, tense by tense; (B) Polish→English, one sentence per unit (6); (C) Polish→English with context and no tense label (6); (D) Bob asks the questions. No new Murphy unit. Present perfect was previewed only, because Bob chose it for one question (not yet covered in Murphy).
   - Questions used in Part A (avoid repeating exactly):
     - U1: What are you doing right now? / What are your dogs doing at the moment? / Is it quiet in your house right now?
@@ -345,6 +378,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-19** (lesson done in claude.ai chat, synced here afterwards):
+  - Type: grammar (revision)
   - Grammar: Third revision session on Murphy Units 1-6, no new unit. Five parts: (A) Callan-style Q&A, tense by tense; (B) Polish→English, one sentence per unit; (C) Polish→English with context, no tense named, mixed order (Bob asked for the order to be randomised); (D) Bob asks the questions; (E) extended set: 6 sentences per unit (positive, negative, question), 36 planned.
   - Part A questions used (avoid repeating exactly):
     - U1: What are you doing right now? / Are you talking to me while you're swimming? / Is the water cold?
@@ -405,6 +439,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-20** (lesson done in claude.ai chat, voice mode; synced here afterwards):
+  - Type: grammar (revision)
   - Grammar: Fourth revision session on Murphy Units 1-6, no new unit. New format Bob requested: 10 Polish→English sentences per unit (60 total), each set mixing positive/negative/question forms and singular/plural subjects, done unit by unit in order (U1 → U6).
   - Unit 1 sentences used (avoid repeating):
     1. Właśnie teraz czekam na ważny telefon. (positive, singular)
@@ -489,6 +524,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-22** (Callan session, claude.ai chat, voice mode; synced here afterwards):
+  - Type: speaking (Callan Book 1, Stage 2)
   - Context: Bob felt tired and asked for a soft lesson instead of hardcore tense revision, so he suggested resuming Callan book material. No Murphy practiced.
   - Callan: real Callan Book 1, Stage 1/2 content covered:
     - "How many...are there" (doors, pictures, chairs, people)
@@ -512,6 +548,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-27** (Callan session, claude.ai chat, voice mode; synced here afterwards):
+  - Type: speaking (Callan Book 1, Stage 2)
   - Context: Continued from the 2026-10-22 session. No Murphy practiced — full session was Callan Book 1, Stage 2 material.
   - Callan: real Callan Book 1, Stage 2 content covered:
     - Cheap/expensive (comparatives), continued from last session
@@ -546,6 +583,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-28** (claude.ai chat, voice mode; synced here afterwards):
+  - Type: grammar (mixed-tense review)
   - Grammar: Murphy's Additional Exercises mixed review for Units 1–6 (Bob's own book pages not available in this session, so a mixed-tense review was improvised in the same spirit: translation sentences shuffling all six tenses together), followed by a short Callan-style Q&A round, then a round of Bob asking the questions.
   - Part 1 — Mixed-tense translation review (7 sentences, all tenses shuffled):
     1. Teraz robię kawę, bo zwykle piję ją rano. (U1/U3 contrast)
@@ -582,6 +620,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-10-29 (session 2)** (Murphy Unit 7 started + short Callan round; claude.ai chat, voice mode; synced here afterwards):
+  - Type: grammar (Murphy Unit 7 started, with a short Callan round)
   - Grammar: Murphy Unit 7 (present perfect: have/has + past participle) — STARTED, not yet completed. Opened with a do/does warm-up (3 prompts: "does your brother play football?", "do our clients pay on time?", "does she need a new phone?" — all eventually correct, one first-try miss on "plays").
   - Theory covered: present perfect for unspecified time / past-relevant-to-now results, contrasted with past simple for finished/specified time. Noted Bob had already produced a correct present-perfect question on 2026-10-19 ("Have you ever swum?").
   - Sentences practiced (positive, negative, question, with "just"/"yet"/"never", plus one embedded question):
@@ -606,6 +645,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-11-09** (claude.ai chat, voice mode; first lesson after a one-week break):
+  - Type: grammar
   - Context: Bob returned after a one-week break (his own choice, for rest). Opening exchange about being "back" produced several small corrections: "made a break" → "took a break"; "I'm after a break" → "I'm back after a break"; "one week of break" → "a week's break" (needed several attempts — article + possessive 's both dropped at different points, resolved after multiple tries).
   - Grammar: do/does warm-up, then continued Murphy Unit 7 (present perfect) with focus on "yet", "already", "just", "never", and "been to".
     - Warm-up (3 prompts): "Does my studio make mobile games?" (took several attempts post-break: subject-verb agreement do→does, plus "a mobile games"→"mobile games"); "Do our clients pay on time?" (correct first try); "Does she need a new phone?" (correct first try, with article).
@@ -638,6 +678,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-11-13** (claude.ai chat, voice mode):
+  - Type: grammar
   - Non-grammar task: Bob asked for help drafting a short, friendly change-log message to his publisher for a new TestFlight build. Built up step by step; final draft delivered in chat. (Content omitted from this log.)
   - Spontaneous grammar question: Bob asked why "I haven't received an answer yet" uses present perfect rather than "I didn't receive the answer." Explained the present-relevance distinction (still missing now, vs. a finished past moment) and the "an answer" vs. "the answer" article point. Bob then produced and self-corrected a full example about unfinished cupboards in his cellar ("I haven't finished building the cupboards in my cellar yet"), working through dropped-subject, article, and word-order ("yet" placement) issues himself, including asking why plural nouns still sometimes need "the" — a good sign of rule internalization, not just pattern-matching.
   - Grammar: Murphy Unit 7 (present perfect) continued, two 5-sentence sets, do/does warm-up first (all 3 correct, one needed an article + verb-form fix: "Does the publisher need a new build?").
@@ -652,6 +693,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-11-18** (voice mode, synced afterwards):
+  - Type: grammar
   - Sync: the github.io link could not be opened by voice Claude; the github.com repository link worked (so the repo's README.md, which mirrors this log, is the link for voice Claude).
   - Grammar: fifth Units 1–6 revision round, Part A only (Callan-style Q&A U1–U6: looking at / holding / sitting; dinner time, who cooks, team meetings; Wednesday evenings vs this evening; first game Numbala — remember / know / belong; when he made Numbala, worked with a team; what he was doing at university). Part B (Polish sentences) not started — resume there next time.
   - Extra drill (Bob's request): Callan-style do/does and have/has. Claude asked first, then Bob asked the questions.
@@ -677,6 +719,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-11-23** (text session with Claude Code; no lesson content — sync troubleshooting only):
+  - Type: no lesson (log sync troubleshooting; not counted)
   - Problem: voice Claude could not open the log reliably. On 2026-11-18 the repository link worked but the github.io link did not; on 2026-11-23 the repository link was refused, because voice Claude's fetch tool opens only addresses that a web search returned. A view of the log dated "2026-10-19" was also reported on 2026-11-18.
   - Findings: the log was never stuck. It was published after every logged session (2026-10-19, 10-20, 10-22, 10-27, 10-28, 10-29, 11-09, 11-13, 11-18), and all public addresses showed "Last synced: 2026-11-18". A web search for the repository name does not return the repository, and the Pages copy carries a robots.txt that asks search engines not to index it. The "2026-10-19" view most likely came from an old cached copy on the voice side.
   - Changes: the publish routine was rebuilt as a script that sets "Last synced" automatically, a "key facts" block now sits at the very top of the log, and the next steps moved into their own file (Progress/next-steps.md).
@@ -686,6 +729,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-11-23 (voice mode lesson)** (synced afterwards):
+  - Type: grammar (revision)
   - Troubleshooting at the start of the session: voice Claude could not read the log text, because its search and fetch tools return an old saved copy of the repository page (file list only). Fix agreed: Bob pastes the "START HERE" block from the README at the start of each session. Also agreed: put "Last synced" and the current Murphy unit into the repository description (done on 2026-11-23; the publish script now updates it each time).
   - Grammar: fifth Units 1–6 revision round, PART B (Polish → English), fast drill, one sentence at a time. ALL 6 UNITS DONE (60 sentences). The sentences are recorded below in English as given in the notes; the Polish prompts were not recorded. (Avoid repeating these sets.)
   - Unit 1 — present continuous:
@@ -769,7 +813,8 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 ---
 
 - **2026-12-11:**
-  - Type: speaking lesson (voice, claude.ai). No Murphy unit, no Callan book material.
+  - Type: speaking
+  - Context: voice, claude.ai. No Murphy unit, no Callan book material.
   - Work scenarios practised (do not repeat these exact ones):
     1. Polite disagreement with a teammate about feature timing (present perfect encouraged)
     2. Giving feedback on a design to a colleague
@@ -790,7 +835,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
   - Small slips: "second one is from X" → "the second one…"; "in recent time" → "recently" / "in recent times"; "an painter" → "a painter"; "based on the other ideas" → "based on ideas from other designers"; "that's the strongest point" → "I think the strongest point is…"; "three four prototypes" → "three or four prototypes".
   - Strengths: clear three-part stand-up structure; correct first conditional ("it will be obvious if we advertise"); self-corrected "simpler" and a mid-sentence "I suggest" slip without help; confident, natural answers under pushback; good word choice ("noise" for visual clutter).
   - Vocabulary added: blockers, a later iteration, outline thickness, at the same time, proper advertising, "I suggest" + -ing (see vocabulary.md).
-  - Counters: speaking lessons since last grammar lesson — not recorded (prior count unknown). Baseline speaking check: NOT done.
+  - Counters: first speaking lesson after the last grammar lesson (2026-11-23), so 1 of 4 in the 4:1 mix. Baseline speaking check: NOT done.
   - Next steps: keep drilling articles (a/an/the), still the main recurring error; do the baseline speaking check (overdue); record the exact Callan page/question number; drill "suggest + -ing", past simple with "yesterday", and "at the same time".
 
 ---
@@ -799,7 +844,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 
 - **Current Stage:** Stage 2 (Book 1 covers Stages 1–2)
 - **Current Book:** Book 1
-- **Current Page/Question:** continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number still not recorded, worth noting next session
+- **Current Page/Question:** continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number: unknown, ask Bob at the start of the next Callan lesson
 - **Last Updated:** 2026-11-09
 - **Open pronunciation issue (new 2026-11-09):** "bought" — said as "both/boat/board"; coached toward the "short/caught" vowel, improved but not reliable; short targeted drill next time
 - **Open pronunciation issue:** "foot" vs "food" — resolved this session, no longer flagged
