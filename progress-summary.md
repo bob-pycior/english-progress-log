@@ -3,13 +3,13 @@
 **START HERE — key facts (read this block first):**
 
 - Last synced: 2026-12-21
-- Most recent session: 2026-12-21 — speaking: Practised: Callan Book 1, Stage 2 rapid Q&A, and work scenarios (do not repeat these exact ones): Morning stand-up update; Politely pushing back on a work disagreement, using a first conditional; Giving feedback on a colleague's …
+- Most recent session: 2026-12-21 — speaking (includes a baseline check): Practised (do not repeat these exact ones): work scenario pushing back on a tight deadline from a publisher, defending the plan and giving a concrete fallback; baseline speaking check, a 2-minute team introduction (studio, current …
 - Current Murphy unit: Unit 7 — Present perfect (have/has + past participle) — IN PROGRESS; status: Started 2026-10-29 (not yet completed); postponed until the fifth lesson of the 4:1 mix (4 speaking, then 1 grammar); it restarts fresh (Bob's decision, 2026-11-23). Units 1–6 completed.
 - Current Callan stage: Stage 2 (Book 1 covers Stages 1–2); Book 1; position: continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number: unknown, ask Bob at the start of the next Callan lesson
-- Lessons since last grammar lesson: 2 of 4 speaking done.
+- Lessons since last grammar lesson: 3 of 4 speaking done.
 - Mix rule: 4 speaking, then 1 grammar. The mix decides the lesson type. Next-step lines are only suggestions.
-- Last baseline check: none recorded
-- Next step: Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-21).
+- Last baseline check: 2026-12-21
+- Next step: Next lesson is SPEAKING (the 4th of 4), with a short drill on the embedded question "I have no idea what ... is". The baseline speaking check was done on 2026-12-21; the next one is due in about a month.
 - Next step: Murphy Unit 7 (present perfect) is postponed until the fifth lesson in the 4:1 mix (4 speaking, then 1 grammar). It restarts fresh, as Bob decided on 2026-11-23.
 - More next steps: see "Next steps" below.
 
@@ -55,7 +55,7 @@ Tracks units completed, when, and recurring errors seen in each unit.
 
 ## Next steps
 
-1. Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-21).
+1. Next lesson is SPEAKING (the 4th of 4), with a short drill on the embedded question "I have no idea what ... is". The baseline speaking check was done on 2026-12-21; the next one is due in about a month.
 2. Murphy Unit 7 (present perfect) is postponed until the fifth lesson in the 4:1 mix (4 speaking, then 1 grammar). It restarts fresh, as Bob decided on 2026-11-23.
 3. Log vocabulary: keep adding the words that come up in each lesson to the vocabulary list.
 4. Callan page/question number: unknown, ask Bob at the start of the next Callan lesson. The position so far: Book 1, Stage 2, continuing from the tallest/biggest tree questions.
@@ -67,6 +67,7 @@ Tracks units completed, when, and recurring errors seen in each unit.
 10. At the start of each voice session, Bob pastes the "START HERE" block from the README, because voice Claude cannot read the live log page.
 11. Speaking-lesson drills (from 2026-12-11): articles a/an/the (still the main recurring error, e.g. "the best moment", "the most common reason"), "suggest" + -ing, past simple with "yesterday", plural agreement ("there are no blockers"), "at the same time". The count of lessons since the last grammar lesson is now worked out from the Type of each Session Log entry.
 12. Speaking-lesson drills (from 2026-12-21): past simple for a finished action ("I had eggs for breakfast"), "people were" / "there were", keep the subject "I", no "will" after "if" in the first conditional. Articles remain the most frequent error.
+13. Speaking-lesson drills (from the second 2026-12-21 lesson): "a few" vs. "few", countable vs. uncountable ("a lot of stuff", "not many games"), 3rd person -s ("my day begins"), "according to", "approach to", "analysis" (noun).
 
 ---
 
@@ -97,6 +98,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | 2026-11-23 | grammar (revision) |
 | 2026-12-11 | speaking |
 | 2026-12-21 | speaking |
+| 2026-12-21 | speaking (includes a baseline check) |
 
 - **2026-09-15:**
   - Type: grammar
@@ -878,6 +880,42 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 
 ---
 
+- **2026-12-21 (session 2):**
+  - Type: speaking (includes a baseline check)
+  - Context: voice, claude.ai. A separate lesson from the first 2026-12-21 entry.
+  - Practised (do not repeat these exact ones): work scenario pushing back on a tight deadline from a publisher, defending the plan and giving a concrete fallback; baseline speaking check, a 2-minute team introduction (studio, current project, biggest challenge); Callan Book 1, Stage 2 (page/question number still unknown): comparatives (bicycle vs. car), too...to, many/few vs. a few, inside/outside, begin/end/last, existential "there is/are" with an uncountable noun.
+  - Errors, repeating or blocking (wrong → correct):
+    - "accordingly to" → "according to" (fixed phrase)
+    - "it will be the problem" → "it won't be a problem" (article)
+    - "few months ago" / "few weeks ago" → "a few months ago" / "a few weeks ago" (few vs. a few; repeated twice, self-corrected the second time)
+    - "the daily rewards" → "daily rewards" (no article)
+    - "it should helps" → "it should help" (base verb after "should")
+    - "a merge to game" → "a merge-two game" (compound genre name, hyphenated)
+    - "AI support development" → "AI-supported development"
+    - "the audience really like" → "the audience really likes" (singular collective noun)
+    - "The bicycle is cheaper" → "A bicycle is cheaper than a car" (a general statement needs "a")
+    - "every level of a puzzle game" → "every level in a puzzle game"
+    - "My working day begin... its end" → "My working day begins... it ends" (3rd person -s, repeating pattern)
+    - "It could be advantage" → "It could be an advantage" (article, repeating pattern)
+    - "I have no idea what is the expensive thing" → embedded question word order not completed; flagged for next time
+    - "the chat with my colleague" → "a chat with my colleague" (article, one of many)
+    - "many weird stuff" → "a lot of weird stuff" / "there is a lot of weird stuff" ("stuff" is uncountable)
+    - "is to finish... is finish the MVP" → "is to finish... is to finish the MVP" (needs "to" after "is")
+    - "which I'm making my myself" → "which I'm making myself"
+  - Small slips: "not many game" → "not many games"; "like really much" → "like very much"; "fits ... to the audience" → "fits the audience much better"; "approach for AI" → "approach to AI"; "analyze" → "analysis" (noun).
+  - Strengths: first conditional solid and natural ("If we're behind, we will..."); full "too...to" sentences correct after one example, including an unprompted one ("It's too early to show the build to our publisher."); comparatives correct ("much smaller", "much faster"); long, fluent answers with good mid-sentence self-correction in the pushback scenario and the baseline check.
+  - Baseline check (2-minute team introduction; the first baseline recorded in this log):
+    - Spoke for a long time with very few stops; sentences up to about 20 words; rebuilt several sentences mid-way without help. Tenses mostly correct.
+    - Error pattern 1: articles (still the most frequent, e.g. the studio name with "the", "a full analysis").
+    - Error pattern 2: countable vs. uncountable nouns ("not many games", "very much" not "really much").
+    - Error pattern 3: word form and preposition choice ("analysis" not "analyze", "fits ... much better" not "fits ... to", "approach to AI" not "approach for AI").
+    - Tutor's comparison: first conditional and "too...to" have improved; articles remain the main unresolved pattern.
+  - Vocabulary added: merge-two, fine-tune / balance (see vocabulary.md).
+  - Counters: 3 speaking lessons since the last grammar lesson (2026-11-23). Baseline done: 2026-12-21
+  - Next steps: short drill on the embedded question with "what ... is" (statement word order); "bought" pronunciation drill still open; ask Bob for the Callan page/question number at the start of the next Callan session; keep watching 3rd person -s on singular subjects like "day".
+
+---
+
 ## Callan Method Tracker
 
 - **Current Stage:** Stage 2 (Book 1 covers Stages 1–2)
@@ -896,6 +934,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | 2026-10-27 | Stage 2 | Book 1 | tallest/biggest tree questions | Voice mode, full session of Callan material, no Murphy. Continued cheap/expensive, begin/end/last, inside/outside (incl. "inside of" vs "inside"); also many/few, too...to, "much + adjective" comparatives, "how many...are there" with "can sit" word-order drilling. "foot"/"food" now clear. Errors: dropped subject "I" (reduced after pausing before speaking), articles, existential word order ("six people can sit on my couch"), "more bigger", prepositions, verb agreement, tense slips, "tell a joke" |
 | 2026-10-29 | Stage 2 | Book 1 | tallest/biggest tree questions (position unchanged, reinforced) | Short relaxed round (Bob tired), after Murphy Unit 7. "Which is taller, a house or a tree?" correct first try; "The tallest tree that I have ever seen is the Douglas fir" (3 attempts: relative "that", present perfect, article, "Douglasia" → "Douglas fir"); "How many trees are there in your garden?" — existential word order corrected again ("There are eight trees in my garden") |
 | 2026-12-21 | Stage 2 | Book 1 | Stage 2 rapid Q&A; exact page/question number still not recorded | Voice mode, part of a speaking lesson with work scenarios; see the session log |
+| 2026-12-21 (session 2) | Stage 2 | Book 1 | comparatives, too...to, many/few vs a few, inside/outside, begin/end/last, "there is/are" with uncountables; page/question number still unknown | Too...to and comparatives correct; errors in few vs a few, articles, 3rd person -s |
 
 ---
 
@@ -947,3 +986,5 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | exhibition opening | a gallery event where new artwork is shown | 2026-12-21 | "We went to an exhibition opening last week." |
 | churn | the rate at which users stop using a product | 2026-12-21 | "The data showed a drop in churn." |
 | a lack of knowledge | not knowing enough about something | 2026-12-21 | "His mistake came from a lack of knowledge, not carelessness." |
+| merge-two (game genre) | a puzzle game type where you combine two identical items to make a better one; written with a hyphen before "game" | 2026-12-21 | "We're making a merge-two game." |
+| fine-tune / balance (numbers) | to adjust something carefully (not "settle") | 2026-12-21 | "The economy will need some fine-tuning once we have more data." |
