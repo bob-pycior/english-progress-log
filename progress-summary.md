@@ -2,14 +2,14 @@
 
 **START HERE — key facts (read this block first):**
 
-- Last synced: 2026-12-20
-- Most recent session: 2026-12-11 — speaking: Work scenarios practised: Polite disagreement with a teammate about feature timing (present perfect encouraged); Giving feedback on a design to a colleague; Stand-up update (yesterday / today / blockers); Pitching a project to a …
+- Last synced: 2026-12-21
+- Most recent session: 2026-12-21 — speaking: Practised: Callan Book 1, Stage 2 rapid Q&A, and work scenarios (do not repeat these exact ones): Morning stand-up update; Politely pushing back on a work disagreement, using a first conditional; Giving feedback on a colleague's …
 - Current Murphy unit: Unit 7 — Present perfect (have/has + past participle) — IN PROGRESS; status: Started 2026-10-29 (not yet completed); postponed until the fifth lesson of the 4:1 mix (4 speaking, then 1 grammar); it restarts fresh (Bob's decision, 2026-11-23). Units 1–6 completed.
 - Current Callan stage: Stage 2 (Book 1 covers Stages 1–2); Book 1; position: continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number: unknown, ask Bob at the start of the next Callan lesson
-- Lessons since last grammar lesson: 1 of 4 speaking done.
+- Lessons since last grammar lesson: 2 of 4 speaking done.
 - Mix rule: 4 speaking, then 1 grammar. The mix decides the lesson type. Next-step lines are only suggestions.
 - Last baseline check: none recorded
-- Next step: Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-20).
+- Next step: Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-21).
 - Next step: Murphy Unit 7 (present perfect) is postponed until the fifth lesson in the 4:1 mix (4 speaking, then 1 grammar). It restarts fresh, as Bob decided on 2026-11-23.
 - More next steps: see "Next steps" below.
 
@@ -55,7 +55,7 @@ Tracks units completed, when, and recurring errors seen in each unit.
 
 ## Next steps
 
-1. Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-20).
+1. Next lesson is SPEAKING (Callan-style rapid questions or a work scenario), then run the baseline speaking check, which is overdue (not done as of 2026-12-21).
 2. Murphy Unit 7 (present perfect) is postponed until the fifth lesson in the 4:1 mix (4 speaking, then 1 grammar). It restarts fresh, as Bob decided on 2026-11-23.
 3. Log vocabulary: keep adding the words that come up in each lesson to the vocabulary list.
 4. Callan page/question number: unknown, ask Bob at the start of the next Callan lesson. The position so far: Book 1, Stage 2, continuing from the tallest/biggest tree questions.
@@ -66,6 +66,7 @@ Tracks units completed, when, and recurring errors seen in each unit.
 9. Still pending: British expressions/colloquialisms lesson, embedded questions (progressing — first used 2026-10-29; "where my keys are" slipped on 2026-11-23), and the book's own Additional Exercises (~p.300s).
 10. At the start of each voice session, Bob pastes the "START HERE" block from the README, because voice Claude cannot read the live log page.
 11. Speaking-lesson drills (from 2026-12-11): articles a/an/the (still the main recurring error, e.g. "the best moment", "the most common reason"), "suggest" + -ing, past simple with "yesterday", plural agreement ("there are no blockers"), "at the same time". The count of lessons since the last grammar lesson is now worked out from the Type of each Session Log entry.
+12. Speaking-lesson drills (from 2026-12-21): past simple for a finished action ("I had eggs for breakfast"), "people were" / "there were", keep the subject "I", no "will" after "if" in the first conditional. Articles remain the most frequent error.
 
 ---
 
@@ -95,6 +96,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | 2026-11-23 | no lesson (log sync troubleshooting; not counted) |
 | 2026-11-23 | grammar (revision) |
 | 2026-12-11 | speaking |
+| 2026-12-21 | speaking |
 
 - **2026-09-15:**
   - Type: grammar
@@ -840,12 +842,48 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 
 ---
 
+- **2026-12-21:**
+  - Type: speaking
+  - Context: voice, claude.ai.
+  - Practised: Callan Book 1, Stage 2 rapid Q&A (exact page/question number still not recorded), and work scenarios (do not repeat these exact ones):
+    1. Morning stand-up update
+    2. Politely pushing back on a work disagreement, using a first conditional
+    3. Giving feedback on a colleague's work
+    4. A short pitch under time pressure
+  - Errors, repeating or blocking (wrong → correct):
+    - "Today I have scrambled eggs for breakfast" → "I had scrambled eggs for breakfast" (past simple for a finished action)
+    - "the people was standing outside" → "the people were standing outside" (plural agreement with "people")
+    - "I enjoyed the most that there was a lot of people" → "What I enjoyed most was that there were a lot of people" ("there were" with a plural)
+    - "This week worked on a big project. With my team" → "This week I worked on a big project of my own" (dropped subject "I")
+    - "If he will show me the data, I will do it" → "If he shows me the data, I will do it" (first conditional: no "will" after "if")
+    - "unknowledge" → "a lack of knowledge" / "not knowing the process" (not a real word)
+    - "my most worries is" → "my biggest worry is" (word choice)
+  - Small slips:
+    - "I was with my friends on art opening" → "I went to an exhibition opening with my friends" (article and preposition)
+    - "went with my friends for an exhibition opening" → "went to an exhibition opening" ("to", not "for")
+    - "very nice place" → "a very nice place" (article)
+    - "shop with appliance" → "a shop that sells appliances" (article and phrasing)
+    - "it changed for a exhibition" → "it turned into an exhibition space" (article)
+    - "I don't understand whole process" → "I don't understand the whole process" (article)
+    - "some kind of the churns" → "some kind of churn" (remove "the"; uncountable, not plural)
+    - "a merge two mechanics" → "a merge of two mechanics" (missing "of")
+    - "fits to the genre" → "fits the genre" (no "to")
+    - "from other game" → "from another game" (word choice)
+    - "the color and the shading type" → "the colour and the shading" (British spelling, article)
+    - "very nice piece of art" → "a very nice piece of art" (article)
+  - Strengths: "I didn't start work today because it's Sunday" was correct first try; long, fluent answers in the stand-up and pitch scenarios, recovering well when pausing to think; self-corrected mid-sentence when a tense choice was wrong (noticed the week was already finished); first conditional corrected on the first retry.
+  - Vocabulary added: exhibition opening, churn, a lack of knowledge (see vocabulary.md).
+  - Counters: 2 speaking lessons since the last grammar lesson. Baseline speaking check: NOT done.
+  - Next steps: ask Bob for the Callan page/question number at the next Callan lesson; do the baseline speaking check (overdue); keep highlighting articles, still the most frequent error; the "bought" pronunciation drill is still open (not addressed this session).
+
+---
+
 ## Callan Method Tracker
 
 - **Current Stage:** Stage 2 (Book 1 covers Stages 1–2)
 - **Current Book:** Book 1
 - **Current Page/Question:** continuing past cheap/expensive, begin/end/last, inside/outside, many/few, too...to — exact page/question number: unknown, ask Bob at the start of the next Callan lesson
-- **Last Updated:** 2026-11-09
+- **Last Updated:** 2026-12-21
 - **Open pronunciation issue (new 2026-11-09):** "bought" — said as "both/boat/board"; coached toward the "short/caught" vowel, improved but not reliable; short targeted drill next time
 - **Open pronunciation issue:** "foot" vs "food" — resolved this session, no longer flagged
 
@@ -857,6 +895,7 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | 2026-10-22 | Stage 1/2 | Book 1 | "begin/end/last" with time; "cheap/expensive" comparatives | Voice-mode session, soft lesson (Bob tired). Covered: how many...are there, "all" sentences, body parts (foot/feet, ears, nose/smell), adjectives, into vs in, "like" = similar/same as, why vs because, too...to, many vs few, comparatives, building/rooms, inside/outside, begin/end/last. Errors: articles, verb agreement, prepositions ("different from", "inside of"), double "are". Unresolved: "foot" vs "food" pronunciation |
 | 2026-10-27 | Stage 2 | Book 1 | tallest/biggest tree questions | Voice mode, full session of Callan material, no Murphy. Continued cheap/expensive, begin/end/last, inside/outside (incl. "inside of" vs "inside"); also many/few, too...to, "much + adjective" comparatives, "how many...are there" with "can sit" word-order drilling. "foot"/"food" now clear. Errors: dropped subject "I" (reduced after pausing before speaking), articles, existential word order ("six people can sit on my couch"), "more bigger", prepositions, verb agreement, tense slips, "tell a joke" |
 | 2026-10-29 | Stage 2 | Book 1 | tallest/biggest tree questions (position unchanged, reinforced) | Short relaxed round (Bob tired), after Murphy Unit 7. "Which is taller, a house or a tree?" correct first try; "The tallest tree that I have ever seen is the Douglas fir" (3 attempts: relative "that", present perfect, article, "Douglasia" → "Douglas fir"); "How many trees are there in your garden?" — existential word order corrected again ("There are eight trees in my garden") |
+| 2026-12-21 | Stage 2 | Book 1 | Stage 2 rapid Q&A; exact page/question number still not recorded | Voice mode, part of a speaking lesson with work scenarios; see the session log |
 
 ---
 
@@ -905,3 +944,6 @@ Dated log of what was practiced each session, so exercises/pages aren't repeated
 | at the same time | simultaneously (not "in/on the same time") | 2026-12-11 | "We are making three or four prototypes at the same time." |
 | proper advertising | good-quality marketing (noun "advertising", not "advertise") | 2026-12-11 | "It will be obvious if we do proper advertising." |
 | I suggest + -ing | polite way to recommend an action (not "suggest to") | 2026-12-11 | "I suggest checking the data again." |
+| exhibition opening | a gallery event where new artwork is shown | 2026-12-21 | "We went to an exhibition opening last week." |
+| churn | the rate at which users stop using a product | 2026-12-21 | "The data showed a drop in churn." |
+| a lack of knowledge | not knowing enough about something | 2026-12-21 | "His mistake came from a lack of knowledge, not carelessness." |
